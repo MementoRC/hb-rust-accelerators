@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   checks:
-    uses: Claire-s-Monster/ci-framework/.github/workflows/reusable-ci.yml@5bf949a4e26ca7fda03ac5379b1a941b2f62624a # v5.2.0
+    uses: Claire-s-Monster/ci-framework/.github/workflows/reusable-ci.yml@62b87b25257e812c8ff2ce4487b63e23611db21f # v5.7.0
     permissions:
       contents: write
       id-token: write
@@ -42,7 +42,7 @@ jobs:
       RUST_ACCELERATORS_REQUIRE_RUST: "1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+      - uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
         with:
           pixi-version: v0.82.0
       - name: Install dependencies
@@ -57,7 +57,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+      - uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
         with:
           pixi-version: v0.82.0
       - name: Install dependencies
